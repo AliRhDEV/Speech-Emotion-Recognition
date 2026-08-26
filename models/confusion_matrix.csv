@@ -1,0 +1,9 @@
+,Predicted_Neutral,Predicted_Calm,Predicted_Happy,Predicted_Sad,Predicted_Angry,Predicted_Fearful,Predicted_Disgust,Predicted_Surprised
+True_Neutral,10,4,0,0,0,0,0,0
+True_Calm,1,26,0,1,0,0,0,0
+True_Happy,1,1,13,3,3,6,1,1
+True_Sad,1,2,0,22,0,2,2,0
+True_Angry,0,0,0,0,20,2,6,1
+True_Fearful,2,0,2,3,1,19,2,0
+True_Disgust,0,2,0,3,1,2,20,1
+True_Surprised,0,0,1,0,0,4,1,23

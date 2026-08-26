@@ -1,0 +1,41 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw dataset - obtain RAVDESS separately and place it here
+dataset/RAVDESS/
+
+# Large precomputed feature arrays - regenerate locally with:
+#   python src/preprocess.py
+dataset/X.npy
+dataset/X_mfcc.npy
+dataset/X_mfcc_3channel.npy
+dataset/X_mfcc_3channel_4sec.npy
+dataset/X_mfcc_3channel_60mfcc.npy
+
+# Stale / superseded experiment checkpoints (not used by app.py)
+models/emotion_model_best_7361.h5
+models/emotion_model_best_7500.h5
+models/emotion_model_cnn_baseline.h5
+models/emotion_model_cnn_bilstm_attention.h5
+models/*.keras
+models/*.pkl
+models_combined/*.h5
+
+# Personal microphone test recordings
+recorded_audio/

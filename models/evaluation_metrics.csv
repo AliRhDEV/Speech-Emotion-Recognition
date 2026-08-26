@@ -1,0 +1,9 @@
+metric,value
+accuracy,0.4537037037037037
+precision_macro,0.48756850237113397
+recall_macro,0.4308805418719212
+f1_macro,0.38569964385771066
+precision_weighted,0.49839319253305614
+recall_weighted,0.4537037037037037
+f1_weighted,0.40327710831053226
+number_of_test_samples,216.0

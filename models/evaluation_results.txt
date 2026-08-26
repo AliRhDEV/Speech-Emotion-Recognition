@@ -1,0 +1,56 @@
+Step 6: Formal Model Evaluation
+======================================================================
+
+Project:
+Real-Time Speech Emotion Recognition Using MFCC Feature Extraction and Deep Learning
+
+Final Feature Setup:
+- Sample rate: 16000 Hz
+- Duration: 3.0 seconds
+- Number of MFCC coefficients: 40
+- Expected time steps: 94
+- Feature shape per sample: (40, 94, 3)
+- Channel 1: MFCC
+- Channel 2: Delta MFCC
+- Channel 3: Delta-Delta MFCC
+
+Model and Data Files:
+- Model path: C:\Users\alirh\OneDrive\Desktop\emotion-recognition-project\models\emotion_model.h5
+- X_test path: C:\Users\alirh\OneDrive\Desktop\emotion-recognition-project\dataset\X_test.npy
+- y_test path: C:\Users\alirh\OneDrive\Desktop\emotion-recognition-project\dataset\y_test.npy
+- label_classes path: C:\Users\alirh\OneDrive\Desktop\emotion-recognition-project\dataset\label_classes.npy
+
+Shapes:
+- X_test shape: (216, 40, 94, 3)
+- y_test shape: (216,)
+- Model input shape: (None, 40, 94, 3)
+- Model output shape: (None, 8)
+
+Evaluation Metrics:
+- Test loss: 0.8413
+- Test accuracy from model.evaluate: 0.7083
+- Accuracy score: 0.7083
+- Macro precision: 0.7202
+- Macro recall: 0.7097
+- Macro F1-score: 0.7051
+- Weighted precision: 0.7239
+- Weighted recall: 0.7083
+- Weighted F1-score: 0.7056
+
+Classification Report:
+----------------------------------------------------------------------
+              precision    recall  f1-score   support
+
+     Neutral       0.67      0.71      0.69        14
+        Calm       0.74      0.93      0.83        28
+       Happy       0.81      0.45      0.58        29
+         Sad       0.69      0.76      0.72        29
+       Angry       0.80      0.69      0.74        29
+     Fearful       0.54      0.66      0.59        29
+     Disgust       0.62      0.69      0.66        29
+   Surprised       0.88      0.79      0.84        29
+
+    accuracy                           0.71       216
+   macro avg       0.72      0.71      0.71       216
+weighted avg       0.72      0.71      0.71       216
+
